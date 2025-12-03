@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apartment Rental Filter</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Find Your Perfect Apartment</h1>
+    </header>
+    <main>
+      <section class="filter-section">
+        <h2>Filter Apartments</h2>
+        <div class="filters">
+          <div class="filter-group">
+            <label for="price-range">Max Price:</label>
+            <input
+              type="range"
+              id="price-range"
+              min="500"
+              max="3000"
+              value="3000"
+              step="100"
+            />
+            <span id="price-value">$3000</span>
+          </div>
+
+          <div class="filter-group">
+            <label for="bedrooms">Bedrooms:</label>
+            <select id="bedrooms">
+              <option value="all">Any</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4+</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="city">City:</label>
+            <select id="city">
+              <option value="all">All Cities</option>
+              <option value="Paderborn">Paderborn</option>
+              <option value="Bielefeld">Bielefeld</option>
+              <option value="Guetersloh">Guetersloh</option>
+              <option value="Muenster">Muenster</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label>
+              <input type="checkbox" id="pets-allowed" /> Tiere Erlaubt
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <label> <input type="checkbox" id="parking" /> Parkplatz </label>
+          </div>
+
+          <button id="reset-filters">Filter zurücksetzen</button>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div class="results-header">
+          <h2>Verfügbare Wohnungen</h2>
+          <p id="results-count">Zeige 0 Wohnungen</p>
+        </div>
+        <div id="apartments-grid" class="apartments-grid"></div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 Wohnung Finder</p>
+    </footer>
+  </body>
+</html>
